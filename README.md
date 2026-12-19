@@ -1,12 +1,10 @@
-# Cameron Mills
-
-**Fractional CTO and interim operator** · [Samurai Solutions Group](#) · Oakland, CA
+[Samurai Solutions Group](#)
 
 I help Series A–C and PE-backed companies in fintech, regulated industries and marketplaces get delivery, data and teams working like one system.
 
 ## Where I come from
 
-- **Started at the keyboard.** Lotus Notes developer, then Oracle DBA. I've been doing normalization, indexing and replication conflicts since before "NoSQL" was a word.
+- **Started at the keyboard.** Lotus Notes developer and DBA, then Oracle DBA. I've been doing normalization, indexing and replication conflicts since before "NoSQL" was a word.
 - **Regulated infrastructure.** At Genentech I ran automation engineering projects under FDA 21 CFR Part 11.
 - **Payments-scale data.** At Visa and PayPal I ran program management on Hadoop data lakes and ML infrastructure for merchant risk models.
 - **Platforms and communities.** I was PMO at Couchsurfing and co-founded RVillage, which was acquired by Thor Industries.
